@@ -5,17 +5,12 @@ document.querySelector(".close").addEventListener("click",close);modal.addEventL
 document.querySelectorAll(".filters button").forEach(btn=>btn.addEventListener("click",()=>{document.querySelector(".filters .active").classList.remove("active");btn.classList.add("active");const f=btn.dataset.filter;document.querySelectorAll(".project").forEach(card=>card.hidden=f!=="all"&&card.dataset.category!==f)}));
 const orb=document.querySelector(".orb");if(matchMedia("(pointer:fine)").matches)addEventListener("pointermove",e=>{orb.style.transform="translate("+((e.clientX/innerWidth-.5)*18)+"px,"+((e.clientY/innerHeight-.5)*18)+"px)"});
 
-/* Pointer-responsive cube tilt. The cube unfolds on hover/focus. */
-const cubeWrap=document.querySelector(".cube-wrap");
-const cubeEl=document.querySelector(".cube");
-if(cubeWrap&&cubeEl&&matchMedia("(pointer:fine)").matches){
-  cubeWrap.addEventListener("pointermove",e=>{
-    if(cubeWrap.matches(":hover")){
-      const r=cubeWrap.getBoundingClientRect();
-      const x=(e.clientX-r.left)/r.width-.5;
-      const y=(e.clientY-r.top)/r.height-.5;
-      cubeEl.style.transform="rotateX("+(-y*9)+"deg) rotateY("+(x*9)+"deg)";
-    }
-  });
-  cubeWrap.addEventListener("pointerleave",()=>{cubeEl.style.transform="";});
-}
+
+/* Scroll-led transitions */
+const revealItems=document.querySelectorAll(".reveal, .heading, .statement, .about-grid, .contact > *");
+if("IntersectionObserver" in window){
+ const revealObserver=new IntersectionObserver((entries,observer)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}});},{threshold:0.14,rootMargin:"0px 0px -5% 0px"});
+ revealItems.forEach(item=>{item.classList.add("reveal");revealObserver.observe(item);});
+}else{revealItems.forEach(item=>item.classList.add("is-visible"));}
+const progress=document.querySelector(".scroll-progress");let progressTick=false;
+addEventListener("scroll",()=>{if(progressTick)return;progressTick=true;requestAnimationFrame(()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%";progressTick=false;});},{passive:true});
