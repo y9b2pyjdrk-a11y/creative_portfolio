@@ -138,3 +138,35 @@
 @media(prefers-reduced-motion:reduce){
  #works .project .open,.art-cube,.cube-side,#works .project .info{transition:none!important;transform:none}
 }
+
+
+/* Sequential top-first cube unfolding */
+#works .cube-side{
+  transition-property:transform,filter,box-shadow;
+  transition-duration:1.12s,.4s,.65s;
+  transition-timing-function:cubic-bezier(.22,.78,.18,1),ease,ease;
+  transition-delay:0s,0s,0s;
+  will-change:transform;
+}
+/* Close in reverse order: bottom, back, side panels, then top */
+#works .cube-side.bottom{transition-delay:0s,0s,0s}
+#works .cube-side.back{transition-delay:.12s,0s,0s}
+#works .cube-side.left{transition-delay:.22s,0s,0s}
+#works .cube-side.right{transition-delay:.3s,0s,0s}
+#works .cube-side.top{transition-delay:.42s,0s,0s}
+/* Open from the top down, with a small pause for the cube to face forward */
+#works .cube-stage:hover .cube-side.top,
+#works .cube-stage:focus-within .cube-side.top{transition-delay:.12s,0s,0s}
+#works .cube-stage:hover .cube-side.left,
+#works .cube-stage:focus-within .cube-side.left{transition-delay:.34s,0s,0s}
+#works .cube-stage:hover .cube-side.right,
+#works .cube-stage:focus-within .cube-side.right{transition-delay:.46s,0s,0s}
+#works .cube-stage:hover .cube-side.back,
+#works .cube-stage:focus-within .cube-side.back{transition-delay:.62s,0s,0s}
+#works .cube-stage:hover .cube-side.bottom,
+#works .cube-stage:focus-within .cube-side.bottom{transition-delay:.8s,0s,0s}
+#works .cube-stage:hover .cube-side,
+#works .cube-stage:focus-within .cube-side{box-shadow:0 18px 42px #17181718}
+@media(prefers-reduced-motion:reduce){
+  #works .cube-side{transition-delay:0s!important}
+}
