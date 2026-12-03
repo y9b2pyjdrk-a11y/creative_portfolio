@@ -2,69 +2,117 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Creative portfolio — film, graphic design, AI and media art.">
-<title>PORTFOLIO — Creative Practice</title>
+<meta name="description" content="Visual creator portfolio — film, graphic design, digital content and media art.">
+<title>cha. — Visual Creator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="header">
-  <a class="logo" href="#home" aria-label="Home">c<span>h</span>a.</a>
+<div class="scroll-progress"><span></span></div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Home">cha<span>.</span></a>
   <nav><a href="#works">WORKS</a><a href="#about">ABOUT US</a><a href="#contact">CONTACT</a></nav>
-  <div class="header-side">CREATIVE PORTFOLIO<br>SEOUL, KOREA</div>
-  <button class="menu-toggle" aria-label="Open menu">＋</button>
+  <div class="header-note">VISUAL CREATOR<br>SEOUL, KOREA</div>
+  <button class="menu-toggle" aria-label="Toggle menu">＋</button>
 </header>
 <main id="home">
 <section class="hero">
-  <div class="hero-top"><span>CREATIVE PORTFOLIO / 2026</span><span>FILM · GRAPHIC · DIGITAL · MEDIA ART</span></div>
-  <div class="hero-logo" aria-label="cha portfolio"><span>c</span><span>h</span><span>a</span><i>®</i></div>
-  <div class="hero-copy"><h1>보다, 정돈된 세계를<br>보다, 마음에 닿는 디자인을</h1><p>A more organised world. More design that touches your heart.</p></div>
-  <a class="scroll" href="#works"><span>SCROLL</span><b>↓</b></a>
+  <div class="hero-meta"><span>CREATIVE PORTFOLIO / 2026</span><span>FILM · GRAPHIC · DIGITAL · MEDIA ART</span></div>
+  <div class="hero-content">
+    <div class="hero-mark" aria-label="cha"><span>c</span><span>h</span><span>a</span><i>®</i></div>
+    <div class="hero-slogan"><h1>보다, 정돈된 세계를<br>보다, 마음에 닿는 디자인을</h1><p>A more organised world. More design that touches your heart.</p></div>
+  </div>
+  <a class="scroll-cue" href="#works"><span>SCROLL</span><b>↓</b></a>
   <div class="hero-coordinate">VISUAL COMMUNICATION<br>37°33' N / 126°59' E</div>
 </section>
 
 <section class="works section" id="works">
-  <div class="section-top"><div><span class="eyebrow">01 / SELECTED PROJECTS</span><h2>WORKS<span class="count">04</span></h2></div><a class="view-all" href="#project-list">VIEW ALL WORKS <span>↗</span></a></div>
-  <div class="work-filter"><button class="active" data-filter="all">ALL</button><button data-filter="film">FILM & VIDEO</button><button data-filter="graphic">GRAPHIC DESIGN</button><button data-filter="digital">AI / DIGITAL</button><button data-filter="media">MEDIA ART</button></div>
-  <div class="project-grid" id="project-list">
-    <article class="project" data-category="film" data-id="01"><button class="project-open"><div class="project-image image-one"><div class="image-placeholder"><span>01</span><b>너도<br>그렇다</b><small>SHORT FILM / 2026</small></div><span class="image-hover">VIEW PROJECT ↗</span></div><div class="project-info"><div><small>FILM / NARRATIVE</small><h3>너도 그렇다</h3></div><span class="project-number">01 ↗</span></div></button></article>
-    <article class="project" data-category="graphic" data-id="02"><button class="project-open"><div class="project-image image-two"><div class="image-placeholder"><span>02</span><b>VISUAL<br>STUDIES</b><small>POSTER & GRAPHIC / 2025</small></div><span class="image-hover">VIEW PROJECT ↗</span></div><div class="project-info"><div><small>GRAPHIC DESIGN</small><h3>Visual Studies</h3></div><span class="project-number">02 ↗</span></div></button></article>
-    <article class="project" data-category="digital" data-id="03"><button class="project-open"><div class="project-image image-three"><div class="image-placeholder"><span>03</span><b>BETWEEN<br>REALITIES</b><small>AI MOVING IMAGE / 2025</small></div><span class="image-hover">VIEW PROJECT ↗</span></div><div class="project-info"><div><small>AI / MOVING IMAGE</small><h3>Between Realities</h3></div><span class="project-number">03 ↗</span></div></button></article>
-    <article class="project" data-category="media" data-id="04"><button class="project-open"><div class="project-image image-four"><div class="image-placeholder"><span>04</span><b>실존과<br>허상</b><small>SPATIAL MEDIA ART / 2026</small></div><span class="image-hover">VIEW PROJECT ↗</span></div><div class="project-info"><div><small>INSTALLATION</small><h3>실존과 허상</h3></div><span class="project-number">04 ↗</span></div></button></article>
+  <div class="section-heading"><div><span class="eyebrow">01 / SELECTED PROJECTS</span><h2>WORKS</h2></div><a href="#project-list" class="view-all">VIEW ALL WORKS <span>04 ↗</span></a></div>
+  <div class="category-nav" aria-label="Project categories">
+    <button class="active" data-filter="all">ALL WORKS <sup>04</sup></button>
+    <button data-filter="film">FILM & VIDEO</button>
+    <button data-filter="graphic">GRAPHIC DESIGN</button>
+    <button data-filter="digital">DIGITAL CONTENT</button>
+    <button data-filter="media">MEDIA ART</button>
   </div>
-  <div class="works-bottom"><span>SELECTED WORKS — 2025 / 2026</span><span>MORE PROJECTS COMING SOON</span></div>
+  <div class="project-list" id="project-list">
+    <!-- PROJECT 01: Change the image src to your own project image. -->
+    <article class="project" data-category="film">
+      <button class="project-open" data-id="01">
+        <div class="project-image film-image"><img src="images/you-too/you-too-01.jpg" alt="너도 그렇다 대표 이미지" onerror="this.style.display='none'"><span class="image-fallback">01<br><b>너도<br>그렇다</b></span><span class="image-hover">VIEW PROJECT ↗</span></div>
+        <div class="project-caption"><div><small>FILM / NARRATIVE · 2026</small><h3>너도 그렇다</h3></div><span>01 ↗</span></div>
+      </button>
+    </article>
+    <!-- PROJECT 02 -->
+    <article class="project" data-category="graphic">
+      <button class="project-open" data-id="02">
+        <div class="project-image graphic-image"><img src="images/visual-studies/visual-studies-01.jpg" alt="Visual Studies 대표 이미지" onerror="this.style.display='none'"><span class="image-fallback">02<br><b>VISUAL<br>STUDIES</b></span><span class="image-hover">VIEW PROJECT ↗</span></div>
+        <div class="project-caption"><div><small>GRAPHIC DESIGN · 2025</small><h3>Visual Studies</h3></div><span>02 ↗</span></div>
+      </button>
+    </article>
+    <!-- PROJECT 03 -->
+    <article class="project" data-category="digital">
+      <button class="project-open" data-id="03">
+        <div class="project-image digital-image"><img src="images/between-realities/between-realities-01.jpg" alt="Between Realities 대표 이미지" onerror="this.style.display='none'"><span class="image-fallback">03<br><b>BETWEEN<br>REALITIES</b></span><span class="image-hover">VIEW PROJECT ↗</span></div>
+        <div class="project-caption"><div><small>AI / MOVING IMAGE · 2025</small><h3>Between Realities</h3></div><span>03 ↗</span></div>
+      </button>
+    </article>
+    <!-- PROJECT 04 -->
+    <article class="project" data-category="media">
+      <button class="project-open" data-id="04">
+        <div class="project-image media-image"><img src="images/existence-illusion/existence-illusion-01.jpg" alt="실존과 허상 대표 이미지" onerror="this.style.display='none'"><span class="image-fallback">04<br><b>실존과<br>허상</b></span><span class="image-hover">VIEW PROJECT ↗</span></div>
+        <div class="project-caption"><div><small>SPATIAL MEDIA ART · 2026</small><h3>실존과 허상</h3></div><span>04 ↗</span></div>
+      </button>
+    </article>
+  </div>
+  <div class="works-foot"><span>SELECTED WORKS — 2025 / 2026</span><span>IMAGE · MOTION · SPACE</span></div>
 </section>
 
 <section class="about section" id="about">
-  <div class="section-top"><div><span class="eyebrow">02 / ABOUT THE CREATOR</span><h2>ABOUT US</h2></div></div>
+  <div class="section-heading"><div><span class="eyebrow">02 / ABOUT THE CREATOR</span><h2>ABOUT US</h2></div></div>
   <div class="philosophy">
-    <div class="philosophy-label">[ philosophy ]</div>
-    <div><p class="philosophy-title">eloquently<br>expressed <em>silence.</em></p><div class="philosophy-foot"><span>CREATIVE PRACTICE<br>SINCE 2022</span><span class="orbit-mark">✳</span><span>IMAGE / MOTION / SPACE</span></div></div>
+    <span class="eyebrow">[ philosophy ]</span>
+    <div class="philosophy-main"><p>eloquently<br>expressed <em>silence.</em></p><div class="philosophy-foot"><span>CREATIVE PRACTICE<br>SINCE 2022</span><span class="asterisk">✳</span><span>IMAGE / MOTION / SPACE</span></div></div>
   </div>
-  <div class="about-intro"><span class="eyebrow">[ who i am ]</span><p>이미지와 움직임으로 생각을 기록하고,<br>익숙한 장면을 새로운 시선으로 바라봅니다.</p><div class="about-description">영상미디어를 기반으로 영상, 그래픽 디자인, AI 콘텐츠와 공간 미디어를 탐구합니다. 일상에서 발견한 감정과 장면을 시각적인 언어로 옮기고, 다양한 매체를 하나의 이야기로 연결합니다.</div></div>
+  <div class="about-story">
+    <span class="eyebrow">[ what i am ]</span>
+    <div><h3>이미지와 움직임으로 생각을 기록하고,<br>익숙한 장면을 새로운 시선으로 바라봅니다.</h3><p>영상미디어를 기반으로 영상, 그래픽 디자인, AI 콘텐츠와 공간 미디어를 탐구합니다. 일상에서 발견한 감정과 장면을 시각적인 언어로 옮기고, 다양한 매체를 하나의 이야기로 연결합니다.</p></div>
+  </div>
   <div class="services">
-    <div class="service-heading"><span class="eyebrow">[ what i do ]</span><p>다양한 표현 방식을 통해<br>하나의 컨셉과 메시지를 만듭니다.</p></div>
+    <div class="services-intro"><span class="eyebrow">[ what i do ]</span><p>다양한 표현 방식을 통해<br>하나의 컨셉과 메시지를 만듭니다.</p></div>
     <div class="service-list">
-      <article><span class="service-no">01</span><div><h3>ART DIRECTION</h3><p>기획 / 비주얼 콘셉트 / 이미지 메이킹</p><small>사진, CG, 일러스트레이션, 타이포그래피와 인터랙티브 요소를 조합해 프로젝트의 방향성과 시각적 언어를 설계합니다.</small></div><b>↗</b></article>
-      <article><span class="service-no">02</span><div><h3>GRAPHIC DESIGN</h3><p>포스터 / 브랜딩 / 편집 디자인</p><small>이미지와 타이포그래피를 조합해 정보와 감정을 효과적으로 전달하는 그래픽 결과물을 제작합니다.</small></div><b>↗</b></article>
-      <article><span class="service-no">03</span><div><h3>DIGITAL CONTENT</h3><p>AI 콘텐츠 / 디지털 비주얼 / 실험 영상</p><small>새로운 기술과 도구를 활용해 기존의 이미지 표현 방식을 확장하고 새로운 시각적 경험을 제안합니다.</small></div><b>↗</b></article>
-      <article><span class="service-no">04</span><div><h3>MOVIE DIRECTION</h3><p>영상 기획 / 촬영 / 편집</p><small>장면의 흐름과 리듬, 인물의 감정을 고려해 이야기를 전달하는 영상 콘텐츠를 만듭니다.</small></div><b>↗</b></article>
-      <article><span class="service-no">05</span><div><h3>MEDIA ART</h3><p>공간 연출 / 프로젝션 / 인터랙티브</p><small>빛과 영상, 공간의 관계를 탐구하며 관객이 직접 경험할 수 있는 미디어 작업을 기획합니다.</small></div><b>↗</b></article>
+      <article><span>01</span><div><h3>ART DIRECTION</h3><p>기획 / 비주얼 콘셉트 / 이미지 메이킹</p><small>프로젝트의 방향성과 시각적 언어를 설계하고 이미지, 타이포그래피, 인터랙티브 요소를 조합합니다.</small></div><b>↗</b></article>
+      <article><span>02</span><div><h3>GRAPHIC DESIGN</h3><p>포스터 / 브랜딩 / 편집 디자인</p><small>이미지와 타이포그래피를 조합해 정보와 감정을 전달하는 그래픽 결과물을 제작합니다.</small></div><b>↗</b></article>
+      <article><span>03</span><div><h3>DIGITAL CONTENT</h3><p>AI 콘텐츠 / 디지털 비주얼 / 실험 영상</p><small>새로운 기술과 도구를 활용해 이미지 표현 방식을 확장하고 새로운 시각적 경험을 제안합니다.</small></div><b>↗</b></article>
+      <article><span>04</span><div><h3>MOVIE DIRECTION</h3><p>영상 기획 / 촬영 / 편집</p><small>장면의 흐름과 리듬, 인물의 감정을 고려해 이야기를 전달하는 영상 콘텐츠를 만듭니다.</small></div><b>↗</b></article>
+      <article><span>05</span><div><h3>MEDIA ART</h3><p>공간 연출 / 프로젝션 / 인터랙티브</p><small>빛과 영상, 공간의 관계를 탐구하며 관객이 직접 경험할 수 있는 미디어 작업을 기획합니다.</small></div><b>↗</b></article>
     </div>
   </div>
-  <div class="about-statement">A MORE ORGANISED WORLD.<br>MORE DESIGN THAT TOUCHES<br><em>YOUR HEART.</em></div>
-  <div class="member"><div class="member-title"><span class="eyebrow">[ member ]</span><span>01 CREATOR</span></div><div class="member-card"><div class="member-symbol">c<span>h</span>a.</div><div><small>VISUAL CREATOR / DESIGNER</small><h3>CREATIVE<br>PORTFOLIO</h3><p>Film · Graphic · Digital · Media Art</p></div><span class="member-arrow">↗</span></div></div>
+  <div class="statement"><p>A MORE ORGANISED WORLD.<br>MORE DESIGN THAT TOUCHES<br><em>YOUR HEART.</em></p></div>
+  <div class="member">
+    <div class="member-heading"><span class="eyebrow">[ member ]</span><span>01 CREATOR</span></div>
+    <div class="member-card"><div class="member-logo">cha.</div><div><small>VISUAL CREATOR / DESIGNER</small><h3>CREATIVE<br>PORTFOLIO</h3><p>Film · Graphic · Digital · Media Art</p></div><span class="member-arrow">↗</span></div>
+  </div>
+  <div class="company">
+    <span class="eyebrow">[ profile ]</span><div><h3>PROFILE</h3><dl><dt>NAME</dt><dd>CHA / VISUAL CREATOR</dd><dt>FIELD</dt><dd>FILM · GRAPHIC · DIGITAL · MEDIA ART</dd><dt>BASED</dt><dd>SEOUL, KOREA</dd><dt>EDUCATION</dt><dd>VISUAL MEDIA</dd></dl></div>
+  </div>
+</section>
+
+<section class="topics section">
+  <div class="section-heading"><div><span class="eyebrow">03 / RECENT NOTE</span><h2>TOPICS</h2></div><span class="eyebrow">ARCHIVE / 2026</span></div>
+  <article class="topic-card"><span>2026.12.03</span><div><h3>Visual archive — selected works</h3><p>영상과 그래픽, 디지털 실험을 통해 쌓아온 시각적 기록을 소개합니다.</p></div><span>↗</span></article>
 </section>
 
 <section class="contact section" id="contact">
-  <div class="section-top"><div><span class="eyebrow">03 / GET IN TOUCH</span><h2>CONTACT</h2></div></div>
-  <div class="contact-main"><p>새로운 시선과 이야기를<br>함께 만들어갈 기회를 기다립니다.</p><a href="mailto:hello@example.com">LET'S<br><em>TALK.</em><span>↗</span></a></div>
-  <div class="contact-bottom"><span>AVAILABLE FOR COLLABORATION</span><a href="mailto:hello@example.com">HELLO@EXAMPLE.COM</a><span>SEOUL, KOREA</span></div>
+  <span class="eyebrow">04 / GET IN TOUCH</span>
+  <p class="contact-copy">새로운 시선과 이야기를<br>함께 만들어갈 기회를 기다립니다.</p>
+  <a class="contact-link" href="mailto:hello@example.com">CONTACT<br><em>ME.</em><span>↗</span></a>
+  <div class="contact-foot"><span>AVAILABLE FOR COLLABORATION</span><a href="mailto:hello@example.com">HELLO@EXAMPLE.COM</a><span>SEOUL, KOREA</span></div>
 </section>
 </main>
-<footer><a class="logo" href="#home">cha.</a><span>© 2026 CREATIVE PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a></footer>
+<footer class="site-footer"><a class="brand" href="#home">cha<span>.</span></a><span>© 2026 CREATIVE PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a></footer>
 
-<div class="modal" aria-hidden="true"><button class="modal-close">CLOSE ×</button><div class="modal-content"><span class="eyebrow" id="modal-category">PROJECT / 01</span><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-gallery" id="modal-gallery"><div class="gallery-placeholder">PROJECT IMAGES / VIDEO</div></div><span class="modal-bottom">CREATIVE PORTFOLIO — SELECTED WORKS</span></div></div>
+<div class="project-modal" aria-hidden="true"><button class="modal-close">CLOSE ×</button><div class="modal-inner"><span class="eyebrow" id="modal-category">PROJECT / 01</span><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-media" id="modal-media"></div><span class="eyebrow modal-end">CREATIVE PORTFOLIO — SELECTED WORKS</span></div></div>
 <script src="script.js"></script>
 </body></html>
